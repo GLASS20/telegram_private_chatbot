@@ -33,21 +33,21 @@ const adminStatusCache = new Map();
 
 // --- 本地题库 (15条) ---
 const LOCAL_QUESTIONS = [
-    {"question": "冰融化后会变成什么？", "correct_answer": "水", "incorrect_answers": ["石头", "木头", "火"]},
-    {"question": "正常人有几只眼睛？", "correct_answer": "2", "incorrect_answers": ["1", "3", "4"]},
-    {"question": "以下哪个属于水果？", "correct_answer": "香蕉", "incorrect_answers": ["白菜", "猪肉", "大米"]},
-    {"question": "1 加 2 等于几？", "correct_answer": "3", "incorrect_answers": ["2", "4", "5"]},
-    {"question": "5 减 2 等于几？", "correct_answer": "3", "incorrect_answers": ["1", "2", "4"]},
-    {"question": "2 乘以 3 等于几？", "correct_answer": "6", "incorrect_answers": ["4", "5", "7"]},
-    {"question": "10 加 5 等于几？", "correct_answer": "15", "incorrect_answers": ["10", "12", "20"]},
-    {"question": "8 减 4 等于几？", "correct_answer": "4", "incorrect_answers": ["2", "3", "5"]},
-    {"question": "在天上飞的交通工具是什么？", "correct_answer": "飞机", "incorrect_answers": ["汽车", "轮船", "自行车"]},
-    {"question": "星期一的后面是星期几？", "correct_answer": "星期二", "incorrect_answers": ["星期日", "星期五", "星期三"]},
-    {"question": "鱼通常生活在哪里？", "correct_answer": "水里", "incorrect_answers": ["树上", "土里", "火里"]},
-    {"question": "我们用什么器官来听声音？", "correct_answer": "耳朵", "incorrect_answers": ["眼睛", "鼻子", "嘴巴"]},
-    {"question": "晴朗的天空通常是什么颜色的？", "correct_answer": "蓝色", "incorrect_answers": ["绿色", "红色", "紫色"]},
-    {"question": "太阳从哪个方向升起？", "correct_answer": "东方", "incorrect_answers": ["西方", "南方", "北方"]},
-    {"question": "小狗发出的叫声通常是？", "correct_answer": "汪汪", "incorrect_answers": ["喵喵", "咩咩", "呱呱"]}
+    {"question": "下面哪一项正好有两个 ⭐？", "correct_answer": "⭐🌙⭐", "incorrect_answers": ["⭐⭐🌙⭐", "🌙⭐⭐⭐", "⭐🌙🌙"]},
+    {"question": "下面哪一项左右两边的表情完全一样？", "correct_answer": "🙂☕🙂", "incorrect_answers": ["🙂☕🙃", "😀☕🙂", "🙂🍵😀"]},
+    {"question": "下面哪一项中，第三个字是“猫”？", "correct_answer": "小狗猫", "incorrect_answers": ["猫小狗", "小猫狗", "狗小猫"]},
+    {"question": "“晴天”通常和哪种天气相反？", "correct_answer": "雨天", "incorrect_answers": ["白天", "春天", "热天"]},
+    {"question": "下面哪个词的第一个字读 zài？", "correct_answer": "载重", "incorrect_answers": ["比赛", "灾难", "现在"]},
+    {"question": "“休”字表示休息，下面哪项最合理？", "correct_answer": "坐下歇一会儿", "incorrect_answers": ["跑步比赛", "大声唱歌", "打开雨伞"]},
+    {"question": "杯子里有水，放进一块冰，冰最后会怎样？", "correct_answer": "融化成水", "incorrect_answers": ["变成石头", "长成树", "变成火焰"]},
+    {"question": "买东西付了 10 元，找回 3 元，原价是多少？", "correct_answer": "7 元", "incorrect_answers": ["6 元", "8 元", "13 元"]},
+    {"question": "如果今天是星期五，明天是星期几？", "correct_answer": "星期六", "incorrect_answers": ["星期四", "星期日", "星期一"]},
+    {"question": "哪一个通常需要雨伞？", "correct_answer": "下雨", "incorrect_answers": ["吃饭", "睡觉", "看书"]},
+    {"question": "下面哪一项是一对反义词？", "correct_answer": "高—低", "incorrect_answers": ["高—大", "冷热—水", "快—马上"]},
+    {"question": "看到红灯时，行人通常应该怎么做？", "correct_answer": "停下等待", "incorrect_answers": ["继续冲过马路", "闭眼快跑", "坐在马路中间"]},
+    {"question": "一只手通常有几根手指？", "correct_answer": "5 根", "incorrect_answers": ["3 根", "4 根", "6 根"]},
+    {"question": "下面哪个词里有“太阳”的“阳”字？", "correct_answer": "阳光", "incorrect_answers": ["杨树", "扬声器", "羊肉"]},
+    {"question": "“雪”通常是冷的，下面哪一个通常是热的？", "correct_answer": "开水", "incorrect_answers": ["冰块", "雪糕", "冰箱"]}
 ];
 
 // --- 辅助工具函数 ---
